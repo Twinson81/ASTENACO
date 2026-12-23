@@ -1,0 +1,53 @@
+ASTENACO 2.0.0 – Legal information
+
+PROJECT
+
+ASTENACO is a private, non-commercial fan project. Support, response times and further updates are not guaranteed.
+
+TERMS OF USE
+
+ASTENACO is a free, independent community project for Star Citizen. Roberts Space Industries and Cloud Imperium Games are not associated with, endorsing or supporting ASTENACO.
+
+ASTENACO displays game information on a paired mobile device and issues individual actions deliberately initiated by the player through the official telemetry interface. Automatic view changes do not perform game actions. No bots, macros, gameplay automation or access to other players’ data. An authorised game account, compatible client, Windows PC and trusted local network are required. Features depend on the game, vehicle, seat and SDK.
+
+All features are free with no ads or donor privileges. Free personal non-commercial use is intended for ASTENACO’s own software components. Third-party rights remain unaffected. The game terms and applicable SDK terms continue to apply.
+
+PRIVACY
+
+The web app uses no ASTENACO cloud account. The Windows bridge receives local game telemetry and immediately filters it to data required for display and controls. Only the selected paired device receives these values on the local network. They include displayed player name, in-game location, ship, game states, vital and environmental values, and an ephemeral seat-change comparison token. Account balances, internal object or seat identifiers and unnecessary equipment details are not transmitted. Vitals are game values, not medical measurements of a person. No sale, pooling of players’ data or advertising.
+
+The telemetry passphrase (not the RSI password) stays on the gaming PC and is stored using Windows DPAPI. Device data (IP, name, identifier, token hash, expiry date), certificates, settings and installation logs are stored locally. The selected device receives game state via HTTPS; the web app uses an essential session cookie (up to one year, revocable; server-side access also expires) and local browser storage for display preferences. The bridge keeps current telemetry in memory; no intentional persistent history of gameplay.
+
+Setup needs internet access to obtain Python, PyPI packages and the official CIG SDK from GitHub. These services receive ordinary connection data such as your public IP address. The bridge does not send game telemetry to those download services. GitHub hosts the project page, downloads and any public issues. Contributions are public; do not post keys, tokens, passphrases, personal data or complete telemetry. GitHub processes its own connection and account data and may process data outside the EEA under its privacy terms: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
+
+Uninstall can optionally delete local application data including the passphrase, pairings and certificates on the PC. Remove device pairings in the launcher, clear browser storage and remove your local CA certificate on the mobile device, stop the bridge and, if needed, back up then remove local configuration, logs and certificate files. Local preferences and device data remain stored locally until removal or pairing expiry. The publisher receives no gameplay telemetry.
+
+Voluntary support emails are processed only to handle the request and, where needed, fix errors (legitimate interest, Art. 6(1)(f) GDPR). This includes sender address, message contents and voluntarily provided attachments. Requests are retained only as long as needed for handling, documented troubleshooting or legal retention requirements; personal content no longer needed is deleted. There is no guaranteed response time. Public technical issues may remain as documentation; please avoid personal details. For voluntary payments, PayPal processes payment data; the recipient may see the name, amount and transaction details to administer the contribution and, where necessary, maintain legally required records (Art. 6(1)(f) or (c) GDPR). Retention depends on these purposes and applicable obligations. PayPal privacy: https://www.paypal.com/at/legalhub/privacy-full.
+
+Where the GDPR applies, rights to access, rectification, erasure, restriction, portability and objection under Articles 15–21 apply. Contact twinson@aon.at. Complaints may be made to the Austrian Data Protection Authority (https://dsb.gv.at/) or another competent supervisory authority. ASTENACO does not carry out automated decision-making or profiling.
+
+SECURITY AND LIABILITY
+
+Setup is unsigned and Windows security features may block it. Use only a trusted download, verify its published checksum and do not broadly disable security controls. Setup changes the documented user.cfg telemetry switches only after consent and backup. With consent, the firewall rule is limited to the private network adapter and local subnet; no router port forwarding.
+
+HTTPS requires a locally generated CA certificate. Install only the certificate generated by your own PC. Compare the SHA-256 fingerprint, never export a private key, and remove the certificate when you no longer use ASTENACO. The CA signing key is not retained; the local server key remains on the PC. Paired devices may be revoked.
+
+Use responsibly. The Web Edition has worked in private testing, but development also encountered issues. There is no guarantee of uninterrupted function, future compatibility, availability or immunity from account action. Not intended for real medical or safety-critical decisions. Stop the bridge if problems occur. Mandatory legal warranty and liability rights remain unaffected, including for personal injury, intent, gross negligence and other non-excludable liability.
+
+SOFTWARE LICENCES
+
+Star Citizen and related marks belong to Cloud Imperium Games or their respective rights holders. ASTENACO uses the official sc-5.0.4 SDK protobuf definitions to generate local Python bindings. Its own code and graphics are separate. The X-ray image is an AI-assisted illustration, not original game artwork.
+
+SDK terms: https://github.com/cig-oss/starcitizen-sdk/blob/sc-5.0.4/LICENSE
+
+Setup stores original SDK licence/notice files and source information in the installed version’s sdk-licenses folder. Python packages retain their licensing information in the local Python environment; an inventory is recorded in the installation directory. Open these folders from About ASTENACO in the Windows launcher. Original third-party licences apply independently.
+
+PUBLISHER, SUPPORT AND PROJECT PAGE
+
+Publisher and controller: Barbara Fürlinger, Straubingerstraße 17, 4600 Wels, Austria.
+
+Support / privacy: twinson@aon.at.
+
+Official ASTENACO project: https://github.com/Twinson81/ASTENACO.
+
+Voluntary contributions are intended solely for development and maintenance. Recipient: Barbara Fürlinger; payment provider: PayPal.Me (https://www.paypal.me/ansokorea). All features remain free, without donor benefits. RSI does not collect or endorse such contributions. At the user’s explicit request, the launcher can open the external link in the browser; PayPal has its own privacy and service terms. ASTENACO sends no gameplay or pairing data and processes no payments. The SDK terms were checked against the installed original licence on 20 December 2026.

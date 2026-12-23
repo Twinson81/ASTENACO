@@ -1,0 +1,53 @@
+ASTENACO 2.0.0 – Rechtliche Informationen
+
+PROJEKT
+
+ASTENACO ist ein privates, nichtkommerzielles Fanprojekt. Es besteht kein Anspruch auf Support, Antwortzeiten oder weitere Updates.
+
+NUTZUNGSBEDINGUNGEN
+
+ASTENACO ist ein kostenloses, unabhängiges Community-Projekt für Star Citizen. Roberts Space Industries und Cloud Imperium Games sind nicht beteiligt und unterstützen oder empfehlen ASTENACO nicht.
+
+ASTENACO zeigt Spieldaten auf einem gekoppelten Mobilgerät an und sendet einzelne, bewusst vom Spieler ausgelöste Aktionen über die offizielle Telemetrieschnittstelle. Automatische Ansichtswechsel lösen keine Spielaktionen aus. Keine Bots, Makros, automatisierte Spielaktionen oder Verwendung fremder Daten. Gültiger Spielzugang, kompatibler Client, Windows-PC und vertrauenswürdiges lokales Netzwerk sind erforderlich. Verfügbare Funktionen hängen vom Spielstand, Schiff, Sitz und SDK ab.
+
+Alle Funktionen sind kostenlos und ohne Werbung oder Spenderprivilegien. Für die eigenen Programmteile ist kostenlose persönliche, nichtkommerzielle Nutzung vorgesehen. Die Rechte der Drittanbieter bleiben unberührt. Es gelten weiterhin die Spielbedingungen und die einschlägigen SDK-Bedingungen.
+
+DATENSCHUTZ
+
+Die Web-App verwendet kein ASTENACO-Cloudkonto. Die Windows-Bridge empfängt lokale Spieltelemetrie und filtert sie direkt nach Empfang auf die benötigten Anzeige- und Steuerungsdaten. Nur das ausgewählte gekoppelte Gerät erhält diese Werte im Heimnetz. Dazu gehören angezeigter Spielername, Spielort, Schiff, Spielzustände, Vital- und Umweltwerte sowie ein temporärer Sitzwechsel-Vergleichswert. Kontostand, interne Objekt- oder Sitzkennungen und nicht benötigte Ausrüstungsdetails werden nicht übermittelt. Vitalwerte sind ausschließlich Spielwerte, keine medizinischen Messungen einer Person. Kein Verkauf, keine Zusammenführung von Spielern und keine Werbung.
+
+Die Telemetrie-Passphrase (nicht das RSI-Passwort) bleibt auf dem Gaming-PC und wird über Windows DPAPI gespeichert. Gerätedaten (IP, Name, Kennung, Token-Hash, Ablaufdatum), Zertifikate, Einstellungen und Setup-Protokolle werden lokal gespeichert. Das ausgewählte Gerät erhält Spielzustände über HTTPS; die Web-App nutzt einen notwendigen Sitzungs-Cookie (bis zu ein Jahr, widerrufbar; serverseitiger Zugriff läuft ebenfalls ab) und lokalen Browserspeicher für Anzeigeoptionen. Die Bridge hält aktuelle Telemetrie im Arbeitsspeicher; keine absichtliche dauerhafte Speicherung der Spielhistorie.
+
+Das Setup benötigt Internet für den Bezug von Python, Paketen von PyPI und dem offiziellen CIG SDK von GitHub. Diese Dienste erhalten die üblichen Verbindungsdaten wie die öffentliche IP-Adresse. Die Bridge sendet keine Spieltelemetrie an diese Download-Dienste. GitHub stellt die Projektseite, Downloads und gegebenenfalls öffentliche Issues bereit. Beiträge sind öffentlich; keine Schlüssel, Tokens, Passphrase, personenbezogenen Daten oder vollständige Telemetrie veröffentlichen. GitHub verarbeitet eigene Verbindungs- und Kontodaten und kann Daten auch außerhalb des EWR nach seinen Datenschutzbedingungen verarbeiten: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
+
+Bei der Deinstallation können die lokalen Anwendungsdaten einschließlich der Passphrase, Kopplungen und Zertifikate am PC optional gelöscht werden. Gerätekopplungen im Launcher entfernen, Browserdaten und eigenes CA-Zertifikat am Mobilgerät löschen, Bridge stoppen und bei Bedarf lokale Konfiguration, Logs und Zertifikatsdateien nach Sicherung entfernen. Lokale Einstellungen und gerätebezogene Daten bleiben bis zur Löschung bzw. zum Ablauf der Kopplung lokal gespeichert. Die Anbieterin erhält keine Spieltelemetrie.
+
+Freiwillige Support-E-Mails werden nur zur Bearbeitung der Anfrage und gegebenenfalls zur Fehlerbehebung verarbeitet (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Erfasst werden die Absenderadresse, Nachrichteninhalt und freiwillig übermittelte Anhänge. Anfragen werden nur so lange aufbewahrt, wie dies für die Bearbeitung, nachvollziehbare Fehlerbehebung oder rechtliche Aufbewahrung erforderlich ist; nicht mehr benötigte personenbezogene Inhalte werden gelöscht. Es gibt keine zugesicherte Bearbeitungszeit. Öffentliche technische Issues können als Dokumentation bestehen bleiben; personenbezogene Inhalte bitte vermeiden. Bei freiwilligen Zahlungen verarbeitet PayPal Zahlungsdaten; der Empfängerin können insbesondere Name, Betrag und Transaktionsdaten für die Verwaltung der Zuwendung und gegebenenfalls gesetzlich erforderliche Nachweise angezeigt werden (Art. 6 Abs. 1 lit. f bzw. c DSGVO). Die Aufbewahrung richtet sich nach diesen Zwecken und einschlägigen Pflichten. PayPal-Datenschutz: https://www.paypal.com/at/legalhub/privacy-full.
+
+Soweit die DSGVO anwendbar ist, bestehen Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch nach Art. 15–21 DSGVO. Anfragen an twinson@aon.at. Beschwerden sind bei der österreichischen Datenschutzbehörde (https://dsb.gv.at/) oder einer zuständigen Aufsichtsbehörde möglich. Keine automatisierte Entscheidung oder Profilbildung durch ASTENACO.
+
+SICHERHEIT UND HAFTUNG
+
+Das Setup ist unsigniert und kann durch Windows-Schutzfunktionen blockiert werden. Verwende nur vertrauenswürdige Downloads, prüfe die veröffentlichte Prüfsumme und deaktiviere Schutzfunktionen nicht pauschal. Die Einrichtung ändert die dokumentierten user.cfg-Telemetrieschalter nur nach Zustimmung und Sicherung. Die Firewall-Regel wird nach Zustimmung auf den privaten Netzwerkadapter und das lokale Subnetz eingeschränkt; keine Router-Portweiterleitung.
+
+Ein eigenes lokal erzeugtes CA-Zertifikat ist für HTTPS nötig. Installiere nur das Zertifikat deines eigenen PCs. Vergleiche den SHA-256-Fingerabdruck, exportiere keinen privaten Schlüssel und entferne das Zertifikat, sobald du ASTENACO nicht mehr nutzt. Der CA-Signaturschlüssel wird nicht dauerhaft gespeichert; der lokale Serverschlüssel bleibt auf dem PC. Gekoppelte Geräte können widerrufen werden.
+
+Nutzung eigenverantwortlich. In privaten Tests hat die Web-Edition funktioniert, bei der Entwicklung gab es auch Fehler. Keine Zusage fehlerfreier Funktion, künftiger Kompatibilität, dauerhafter Verfügbarkeit oder Schutz vor Kontomaßnahmen. Keine Verwendung für echte medizinische oder sicherheitskritische Entscheidungen. Bei Fehlern die Bridge stoppen. Zwingende gesetzliche Gewährleistungs- und Haftungsansprüche bleiben unberührt, insbesondere für Personenschäden, Vorsatz, grobe Fahrlässigkeit und sonstige nicht ausschließbare Haftung.
+
+SOFTWARELIZENZEN
+
+Star Citizen und zugehörige Marken gehören Cloud Imperium Games bzw. den jeweiligen Rechteinhabern. ASTENACO nutzt die offiziellen SDK-Protobuf-Definitionen sc-5.0.4 und erzeugt daraus lokale Python-Schnittstellen. Eigene Programmteile und Grafiken sind davon getrennt. Das Röntgenbild ist eine KI-unterstützte Illustration, kein originales Spielbild.
+
+SDK-Bedingungen: https://github.com/cig-oss/starcitizen-sdk/blob/sc-5.0.4/LICENSE
+
+Das Setup legt die originalen SDK-Lizenz-/Notice-Dateien und Herkunftsinformationen im Ordner sdk-licenses der installierten Version ab. Python-Pakete behalten ihre Lizenzinformationen in der lokalen Python-Umgebung; ein Inventar wird im Installationsordner abgelegt. Im Windows-Launcher sind diese Ordner unter „Über ASTENACO“ erreichbar. Die jeweiligen Original-Lizenzen gelten unabhängig.
+
+ANBIETER, SUPPORT UND PROJEKTSEITE
+
+Anbieterin und Verantwortliche: Barbara Fürlinger, Straubingerstraße 17, 4600 Wels, Österreich.
+
+Support / Datenschutz: twinson@aon.at.
+
+Offizielle ASTENACO-Projektseite: https://github.com/Twinson81/ASTENACO.
+
+Freiwillige Zuwendungen sind ausschließlich für Entwicklung und Wartung vorgesehen. Empfängerin: Barbara Fürlinger; Zahlungsdienst: PayPal.Me (https://www.paypal.me/ansokorea). Alle Funktionen bleiben kostenlos; keine Vorteile für Spender. RSI sammelt oder unterstützt diese Zuwendungen nicht. Der Launcher kann auf ausdrücklichen Wunsch den externen Link im Browser öffnen; PayPal hat eigene Datenschutz- und Nutzungsbedingungen. ASTENACO übermittelt keine Spiel- oder Kopplungsdaten und verarbeitet keine Zahlungen. Die verwendete SDK-Lizenz wurde am 20.12.2026 anhand des installierten Originaltexts geprüft.
