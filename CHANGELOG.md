@@ -6,9 +6,9 @@ First release of the Web Edition prepared for public distribution, based on the 
 
 Erste zur Veröffentlichung vorbereitete Web-Edition auf Basis der im Spiel erprobten 1.9.8. Versionsangaben und zweisprachige Anbieter-/Datenschutzhinweise ergänzt, Installations- und Funktionsdokumentation erstellt. Keine beabsichtigte Änderung an der bewährten Telemetrie, Kopplung oder Spielsteuerung. Keine native APK oder separate iOS-Binärdatei erforderlich.
 
-Documentation updated on 23 December 2026: successful owner-reported tests on Windows 11, Lenovo Android 10 tablet, Samsung S24 and iPhone 14 Pro; manual HTTPS address entry is documented for older cameras. Gameplay demonstration added. The installer and update package are unchanged.
+Documentation updated on 23 December 2026: successful owner-reported tests on Windows 11, Lenovo Android 10 tablet, Samsung S24 and iPhone 14 Pro; manual HTTPS address entry is documented for older cameras. Gameplay demonstration added. The installer is unchanged. For the first public release, only the complete setup is offered; the separate update ZIP remains a private test package.
 
-Dokumentation am 23. Dezember 2026 ergänzt: bestätigte Tests mit Windows 11, Lenovo Android 10, Samsung S24 und iPhone 14 Pro; manuelle HTTPS-Adresseingabe bei älteren Kameras dokumentiert. Präsentationsvideo ergänzt. Setup und Update-Paket unverändert.
+Dokumentation am 23. Dezember 2026 ergänzt: bestätigte Tests mit Windows 11, Lenovo Android 10, Samsung S24 und iPhone 14 Pro; manuelle HTTPS-Adresseingabe bei älteren Kameras dokumentiert. Präsentationsvideo ergänzt. Setup unverändert. Für die erste öffentliche Version wird ausschließlich das vollständige Setup angeboten; das separate Update-ZIP bleibt ein privates Testpaket.
 
 ## 1.9.8 (private preview)
 

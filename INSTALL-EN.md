@@ -23,7 +23,7 @@
 ## 4. Play, update and uninstall
 
 - Star Citizen must be running. Unsupported actions and ship/seat features stay unavailable. Use the gear icon to configure language, automatic/manual switching, operating modes, visible tabs, colours and body model. Portrait and landscape are supported.
-- To update an existing Web Edition, choose **Install update** and the official update ZIP. Existing settings are preserved. Do not use this package with the old native APK or private Linux edition.
+- For future Web Edition updates, use **Install update** when a compatible official update ZIP is available. The first public version 2.0.0 does not require an update ZIP. Do not use Web Edition updates with the old native APK or private Linux edition.
 - If disconnected, check bridge status, PC IP, shared network, certificate and pairing. Use **Repair network / firewall** if necessary. A changed IP or expired certificate can require a new certificate.
 - In Settings, choose **Uninstall ASTENACO**. Local data and app firewall rules can be removed optionally. Star Citizen, its user.cfg, shared Python runtime and older shared setup logs are retained. If necessary, inspect the user.cfg backup and restore the telemetry settings without overwriting unrelated changes.
 - On the mobile device, manually remove the home-screen web app, website data and local CA certificate.

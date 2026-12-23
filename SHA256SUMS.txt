@@ -1,3 +1,2 @@
 77ecf4ff1fc5527eb34f1213473088bd424c36f0cb90f30b14c9126c2a942d61  ASTENACO-Setup-v2.0.0.exe
-c2d76d23fc0671ea1b9f6bf82d1b1b476458167b5adc9ba4da3b48b241edc8fd  ASTENACO-Launcher-Web-Update-v2.0.0.zip
 5cb8e8c8dfb733f14d9aa2113bd4eac37811d4dd89e3e32e752eb9dd67e8cfb9  ASTENACO-Demo-v2.0.0.mp4

@@ -23,7 +23,7 @@
 ## 4. Spielen, Updates und Deinstallation
 
 - Star Citizen muss laufen. Fehlende Spielaktionen und nicht unterstützte Sitz-/Schiffsfunktionen werden nicht freigeschaltet. Über das Zahnrad lassen sich Sprache, automatische/manuelle Umschaltung, Betriebsmodi, sichtbare Reiter, Farben und Körpermodell auswählen. Hoch- und Querformat werden unterstützt.
-- Neue Web-Edition über **Update installieren** und das offizielle Update-ZIP einspielen. Bestehende Einstellungen bleiben erhalten. Nicht für die alte native APK- oder private Linux-Edition verwenden.
+- Für künftige Web-Edition-Updates kann **Update installieren** verwendet werden, sofern ein passendes offizielles Update-ZIP veröffentlicht wird. Für die erste öffentliche Version 2.0.0 ist kein Update-ZIP erforderlich. Nicht für die alte native APK- oder private Linux-Edition verwenden.
 - Falls die Verbindung abbricht: Bridge-Status, PC-IP, gemeinsames WLAN/Netz, Zertifikat und Kopplung prüfen. Falls nötig die Funktion „Netzwerk / Firewall reparieren“ nutzen. Nach einer IP-Änderung oder Ablauf kann ein neues Zertifikat erforderlich sein.
 - Unter Einstellungen **ASTENACO deinstallieren**. Lokale Daten und eigene Firewall-Regeln nach Wunsch entfernen. Star Citizen, dessen user.cfg, gemeinsam genutztes Python und ältere gemeinsame Setup-Protokolle bleiben unberührt. Bei Bedarf die user.cfg-Sicherung prüfen und gezielt die Telemetrieeinstellungen zurücksetzen, ohne andere Änderungen zu überschreiben.
 - Auf Mobilgerät Web-App/Startbildschirm-Verknüpfung, Website-Daten und das eigene CA-Zertifikat manuell entfernen.

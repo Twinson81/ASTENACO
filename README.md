@@ -10,7 +10,7 @@ ASTENACO macht Smartphone oder Tablet zum zweiten Cockpit-Display für Star Citi
 
 ## Download / Herunterladen
 
-[GitHub Releases](https://github.com/Twinson81/ASTENACO/releases) — **ASTENACO-Setup-v2.0.0.exe** for new installations; the separate update ZIP is for existing ASTENACO Web Edition installations. Check the SHA-256 file before running the unsigned installer. / Für Neuinstallationen die EXE verwenden, für vorhandene Web-Editionen das separate Update-ZIP. Die Prüfsumme vor dem Start der unsignierten EXE prüfen.
+[GitHub Releases](https://github.com/Twinson81/ASTENACO/releases) — Download **[ASTENACO-Setup-v2.0.0.exe](https://github.com/Twinson81/ASTENACO/releases/download/v2.0.0/ASTENACO-Setup-v2.0.0.exe)** for installation. Check the SHA-256 file before running the unsigned installer. This is the first public release; no separate update package is required. / Für die Installation die EXE herunterladen und die Prüfsumme vor dem Start der unsignierten EXE prüfen. Für diese erste öffentliche Version ist kein separates Update-Paket erforderlich.
 
 - [Installation — English](INSTALL-EN.md) · [Installation — Deutsch](INSTALL-DE.md)
 - [Features / Funktionsübersicht](FUNCTIONS.md)
